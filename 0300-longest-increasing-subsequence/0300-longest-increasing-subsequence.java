@@ -13,7 +13,7 @@ class Solution {
 
         int take = 0;
         if (prev == -1 || nums[i] > nums[prev]) {
-            take = 1 + solve(i + 1, i, nums, dp);
+            take = 1 +  solve(i + 1, i, nums, dp);
         }
 
         return dp[i][prev + 1] = Math.max(take, notTake);
