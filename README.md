@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Virat210/Leethub/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Virat210/Leethub/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/Virat210/Leethub/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/Virat210/Leethub/tree/master/0075-sort-colors) |
 | [0119-pascals-triangle-ii](https://github.com/Virat210/Leethub/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Virat210/Leethub/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Virat210/Leethub/tree/master/0134-gas-station) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Virat210/Leethub/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Virat210/Leethub/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Virat210/Leethub/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Virat210/Leethub/tree/master/0075-sort-colors) |
 | [0179-largest-number](https://github.com/Virat210/Leethub/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/Virat210/Leethub/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Virat210/Leethub/tree/master/0242-valid-anagram) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Virat210/Leethub/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Virat210/Leethub/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/Virat210/Leethub/tree/master/0075-sort-colors) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Virat210/Leethub/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0821-shortest-distance-to-a-character](https://github.com/Virat210/Leethub/tree/master/0821-shortest-distance-to-a-character) |
 | [0986-interval-list-intersections](https://github.com/Virat210/Leethub/tree/master/0986-interval-list-intersections) |
@@ -367,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Virat210/Leethub/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Virat210/Leethub/tree/master/0075-sort-colors) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -537,4 +541,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Virat210/Leethub/tree/master/1143-longest-common-subsequence) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Virat210/Leethub/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
