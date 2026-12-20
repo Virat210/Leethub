@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Virat210/Leethub/tree/master/0007-reverse-integer) |
 | [0062-unique-paths](https://github.com/Virat210/Leethub/tree/master/0062-unique-paths) |
 | [0441-arranging-coins](https://github.com/Virat210/Leethub/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Virat210/Leethub/tree/master/0453-minimum-moves-to-equal-array-elements) |
