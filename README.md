@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Virat210/Leethub/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/Virat210/Leethub/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/Virat210/Leethub/tree/master/0062-unique-paths) |
 | [0441-arranging-coins](https://github.com/Virat210/Leethub/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Virat210/Leethub/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Virat210/Leethub/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Virat210/Leethub/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Virat210/Leethub/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Virat210/Leethub/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Virat210/Leethub/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/Virat210/Leethub/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/Virat210/Leethub/tree/master/0187-repeated-dna-sequences) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Virat210/Leethub/tree/master/0043-multiply-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Virat210/Leethub/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Virat210/Leethub/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/Virat210/Leethub/tree/master/3894-traffic-signal-color) |
